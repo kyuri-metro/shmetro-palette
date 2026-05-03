@@ -1,0 +1,34 @@
+{
+  "name": "@kyuri-metro/shmetro-palette",
+  "version": "0.1.0",
+  "description": "A palette for Shanghai Metro line colors",
+  "type": "module",
+  "author": "Unnamed2964",
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kyuri-metro/shmetro-palette.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kyuri-metro/shmetro-palette/issues"
+  },
+  "homepage": "https://shmetro-line-id-block-generator-v2.umamichi.moe/",
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  }
+}
